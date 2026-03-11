@@ -1,7 +1,7 @@
 *{
     margin: 0;
     padding: 0;
-    border: border-box;   
+    box-sizing: border-box;   
     flex-wrap: nowrap; 
 }
 
@@ -58,12 +58,14 @@ a {
     display: flex;
     gap: 70px;
 }
+
 .time{
-    height: 30px;
+    height: 40px;
     font-size: 18px;
-    padding-left: 8px;
-    padding-right: 8px;
-    padding-top: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
     border: 5px solid white;
     color: black;
     background-color: rgb(243, 238, 177);    
@@ -96,7 +98,7 @@ a {
     display: flex;
     flex-direction: column;
 }
-#pay{
+.pay{
     background-color: rgb(170, 234, 252);
     display: block;
     border: 2px solid rgb(8, 1, 15);
@@ -106,7 +108,7 @@ a {
     font-weight: bold;
     cursor: pointer;
 }
-#pay:hover {
+.pay:hover {
     background-color: #c0f7d5;
     transform: scale(1.1);
     transition: 0.2s;
@@ -160,4 +162,122 @@ a {
 .seat.selected {
     background-color: #a0ebbf;
     border: none;
+}
+
+@media screen and (max-width: 820px) {
+    .head{
+        font-size: 90%;
+    }
+
+    .search{
+        height: 16px;
+        width: 110px;
+        font-size: 12px;
+        text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .sec1{
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .time{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-bottom: 5px;
+    }
+
+    .screen{
+        width: 80%;
+        height: 80px;
+    }
+
+    .sec2{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .arrange{
+        padding-bottom: 80px;
+    }
+    
+    .payment {
+        width: 100%;
+        height: auto;
+        flex-direction: row; 
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 15px 20px;
+        font-size: 16px;
+        margin-right: 10px;
+    }
+
+    #date{
+        font-size: 25px;
+        margin-right: 20px;
+    }
+
+    .ses{
+        font-size: 25px;
+    }
+
+    .pay{
+        font-size: 23px;
+    }
+
+    .ss{
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+        align-items: center;
+        gap: 8px;
+    }
+}
+
+@media screen and (max-width: 525px) {
+
+    .head {
+        flex-direction: column; 
+        height: auto;           
+        padding: 10px;
+        gap: 10px;
+        font-size: 80%; 
+        font-size: 16px;
+    }
+
+    .logo-img{
+        height: 70px;
+        width: auto;
+    }
+
+    .time{
+        height: auto;
+        text-align: center;
+    }
+
+    .arrange {
+       width: 100%;
+       overflow-x: auto; 
+       -webkit-overflow-scrolling: touch;
+    }
+    .seat-container {
+        min-width: 500px; 
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .payment{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
 }

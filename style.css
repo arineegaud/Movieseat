@@ -79,6 +79,10 @@ button {
     height: 17px;
     margin: 5px;
     text-align: center;
+    align-items: center;
+    border: 2px #a5a508 solid;
+    border-radius: 2px;
+
 }
 .footer {
     display: flex;
